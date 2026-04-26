@@ -1,3 +1,9 @@
+body {
+    margin: 0; /* ブラウザが勝手につける不要な隙間をリセットするわ */
+    background-color: #f7f9fa; /* ほんの少しだけグレーがかった上品な背景色よ */
+    font-family: sans-serif; /* 文字の形をスッキリとした現代的なものにするわ */
+    color: #333333; /* 真っ黒ではなく、少し柔らかい黒色で文字を読みやすくするの */
+}
 h1 {
     color: steelblue;
 }
@@ -21,4 +27,36 @@ p {
 .gallery img {
     height: 400px; /* 縦幅を固定 */
     width: auto;   /* 横幅は比率を守るために自動（auto）にする */
+}
+/* ヘッダー全体の設定 */
+header {
+    background-color: white; /* ヘッダー部分は真っ白に */
+    display: flex; /* 横並びの魔法 */
+    justify-content: space-between; /* ロゴは左、リンクは右にピンと張るように配置するわ */
+    align-items: center; /* 縦の真ん中に揃える */
+    padding: 15px 40px; /* 内側に「余白」を作るのが洗練のコツよ */
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05); /* 下にうっすらと上品な影を落とすの */
+}
+
+/* ロゴの文字設定 */
+.header-logo {
+    font-size: 20px;
+    font-weight: bold;
+    color: steelblue;
+}
+
+/* ナビゲーションのリスト設定 */
+.nav-links {
+    display: flex; /* リンク同士も横並びにするわよ */
+    gap: 30px; /* リンクとリンクの間隔 */
+    list-style: none; /* リスト特有の「・」マークを消す */
+    margin: 0;
+    padding: 0;
+}
+
+/* リンクの文字設定 */
+.nav-links a {
+    text-decoration: none; /* リンク特有の下線を消す */
+    color: dimgray;
+    font-weight: bold;
 }
